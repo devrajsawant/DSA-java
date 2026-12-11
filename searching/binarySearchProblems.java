@@ -554,6 +554,50 @@ public class binarySearchProblems {
         // }
 
         // ----------------------------------------------------------------------------------------------------------------------
+        // Q14. Search in 2D matrix
+        // each row will be sorted and 1st elem of n+1 row will be greater than last
+        // element of n row
+
+        // APPROACH:
+        // in reality, there is no 2D array and element exist in single row
+        // so we will apply binary search on 1D array only and then give the 2D indexes
+        // of the final answer
+        // we can find any elem position by applying 2 formulas on 2D matrix
+        // rowIndex = mid/totalCol Ex. 6/4 = 1, therefore rowIndex = 1;
+        // colIndex = mid%totalCol Ex. 6%4 = 2, there for colIndex = 2;
+        // therefore the mid lies on arr[1][2] which value is 16
+
+        // CODE :
+        // int arr[][] = { { 1, 3, 5, 7 }, { 10, 11, 16, 20 }, { 23, 30, 34, 60 } };
+        // int target = 16;
+        // int totalRow = arr.length;
+        // int totalCol = arr[0].length;
+        // int totalSize = totalRow * totalCol;
+        // boolean isFound = false;
+        // int start = 0;
+        // int end = totalSize - 1;
+
+        // while (start <= end) {
+        // int mid = start + (end - start) / 2;
+        // int rowIndex = mid / totalCol;
+        // int colIndex = mid % totalCol;
+        // if (arr[rowIndex][colIndex] == target) {
+        // isFound = true;
+        // System.out.println("target " + target + " exist at [" + rowIndex + "][" +
+        // colIndex + "]");
+        // break;
+        // } else if (arr[rowIndex][colIndex] > target) {
+        // end = mid - 1;
+        // } else {
+        // start = mid + 1;
+        // }
+        // }
+        // if (!isFound) {
+        // System.out.println("target " + target + " does not exist");
+        // }
+
+        // ----------------------------------------------------------------------------------------------------------------------
+        //
 
     }
 }
