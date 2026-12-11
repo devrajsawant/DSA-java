@@ -597,7 +597,40 @@ public class binarySearchProblems {
         // }
 
         // ----------------------------------------------------------------------------------------------------------------------
-        //
+        // Q15. Search in 2D matrix - level 2 (non binary search problem)
+        // same as Q14. sorted array - row and column wise but the first element of n+1
+        // array won't be greater than last
+        // element of n array - rowIndex colIndex formula will not work here
 
+        // APPROACH
+        // we will travel the matrix in 2 direction left and down, since it is sorted
+        // array, the left will always be smaller and down will always be bigger
+        // we will keep doing this until we reach the solution
+
+        // int arr[][] = { { 1, 3, 5, 7 }, { 2, 10, 56, 200 }, { 3, 30, 34, 60 } };
+        // int target = 200;
+        // int totalRow = arr.length;
+        // int totalCol = arr[0].length;
+        // boolean isFound = false;
+        // int currentRow = 0;
+        // int currentCol = totalCol - 1;
+        // while (currentRow < totalRow && currentCol >= 0) {
+        // if (arr[currentRow][currentCol] == target) {
+        // isFound = true;
+        // System.out.println("target " + target + " exist at [" + currentRow + "][" +
+        // currentCol + "]");
+        // break;
+        // } else if (arr[currentRow][currentCol] > target) {
+        // currentCol--;
+        // } else {
+        // currentRow++;
+        // }
+        // }
+        // if (!isFound) {
+        // System.out.println("the target " + target + " does not exist in the arr");
+        // }
+
+
+        
     }
 }
